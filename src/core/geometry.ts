@@ -24,3 +24,6 @@ export const SAFE_MARGIN = 20;
 
 // Facteur de conversion
 export const PIXELS_PER_MM = 10;
+
+// Zone de sécurité intérieure
+export const SAFE_AREA_MARGIN = 20;
